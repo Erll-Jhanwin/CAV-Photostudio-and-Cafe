@@ -22,6 +22,24 @@ services:
         source: /api/*
         destination: https://cav-photostudio-and-cafe.onrender.com/api/*
       - type: rewrite
+        source: /photo-studio
+        destination: /photo-studio/index.html
+      - type: rewrite
+        source: /cafe-menu
+        destination: /cafe-menu/index.html
+      - type: rewrite
+        source: /gallery
+        destination: /gallery/index.html
+      - type: rewrite
+        source: /our-story
+        destination: /our-story/index.html
+      - type: rewrite
+        source: /how-to-book
+        destination: /how-to-book/index.html
+      - type: rewrite
+        source: /privacy-policy
+        destination: /privacy-policy/index.html
+      - type: rewrite
         source: /*
         destination: /index.html
     headers:

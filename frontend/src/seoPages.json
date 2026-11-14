@@ -1,0 +1,37 @@
+{
+  "/": {
+    "title": "CAV Photo Studio & Cafe | Photo Studio & Cafe in Lipa City",
+    "description": "Book portrait, family, couple, birthday and event photography at CAV Photo Studio & Cafe in Lipa City, Batangas. Explore café favorites and reserve online.",
+    "indexable": true
+  },
+  "/photo-studio": {
+    "title": "Photo Studio & Portrait Packages in Lipa City | CAV",
+    "description": "Explore solo, couple, family, friends, birthday, and event photography packages at CAV Photo Studio in Lipa City, Batangas. Choose a session and book online.",
+    "indexable": true
+  },
+  "/cafe-menu": {
+    "title": "Cafe Menu & Coffee in Lipa City, Batangas | CAV",
+    "description": "Explore coffee and café favorites at CAV Photo Studio & Cafe in Tambo, Lipa City, Batangas. Visit for a drink and make time for a studio session.",
+    "indexable": true
+  },
+  "/gallery": {
+    "title": "Photo Studio Gallery | CAV Photo Studio & Cafe Lipa",
+    "description": "See portrait, couple, friends, family, birthday, and event photo samples from CAV Photo Studio in Lipa City, Batangas.",
+    "indexable": true
+  },
+  "/our-story": {
+    "title": "Our Story | CAV Photo Studio & Cafe in Lipa City",
+    "description": "Get to know CAV Photo Studio & Cafe, a welcoming photography studio and coffee spot in Tambo, Lipa City, Batangas.",
+    "indexable": true
+  },
+  "/how-to-book": {
+    "title": "How to Book a Photo Session Online | CAV Lipa",
+    "description": "Learn how to choose a CAV photography package, select a session date, and complete your studio booking online in Lipa City, Batangas.",
+    "indexable": true
+  },
+  "/privacy-policy": {
+    "title": "Privacy Policy | CAV Photo Studio & Cafe",
+    "description": "Read how CAV Photo Studio & Cafe handles personal information used for accounts, photo session bookings, and customer support.",
+    "indexable": true
+  }
+}

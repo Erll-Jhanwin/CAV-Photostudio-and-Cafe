@@ -1,21 +1,19 @@
 {
   "short_name": "CAV",
   "name": "CAV Photo Studio & Cafe",
+  "description": "Photography studio sessions and cafe in Lipa City, Batangas.",
   "icons": [
     {
-      "src": "assets/pics/icon/ICON.jpg",
+      "src": "logo192.png",
       "sizes": "192x192",
-      "type": "image/jpeg"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "assets/pics/icon/ICON.jpg",
-      "type": "image/jpeg",
-      "sizes": "192x192"
-    },
-    {
-      "src": "assets/pics/icon/ICON.jpg",
-      "type": "image/jpeg",
-      "sizes": "512x512"
+      "src": "logo512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ],
   "start_url": ".",

@@ -8,6 +8,7 @@ import { API_BASE_URL } from './api/config';
 import { GlobalLoadingProgress } from './components/ui/GlobalLoadingProgress';
 import { RouteErrorBoundary } from './components/RouteErrorBoundary';
 import { useGlobalLoadingProgressSignal } from './utils/globalLoadingProgress';
+import SeoMetadata from './components/SeoMetadata';
 
 const AdminDashboard = lazy(() => lazyWithRetry(() => import('./pages/AdminDashboard')));
 const LandingPage = lazy(() => lazyWithRetry(() => import('./pages/LandingPage')));
@@ -161,6 +162,7 @@ function App() {
     <AuthProvider>
       <StyledAlertProvider>
         <BrowserRouter>
+          <SeoMetadata />
           <a href="#main-content" className="skip-link">Skip to main content</a>
           <AppErrorBoundary>
             <StartupSplashGate>

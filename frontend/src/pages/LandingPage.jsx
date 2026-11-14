@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import {
   Camera, Coffee, ChevronRight, ChevronLeft, Send, X,
-  ArrowRight, Star, Menu, Check,
+  ArrowRight, Menu, Check,
   User, Users, Heart, Cake, CalendarCheck, Clock
 } from 'lucide-react';
 import axios from 'axios';
@@ -949,6 +949,7 @@ export default function LandingPage({ page = 'home' }) {
         )}
       </header>
 
+      <main>
       {/* Hero Section */}
       {page === 'home' && (() => {
         const isCustomer = user?.role === 'CUSTOMER';
@@ -1377,6 +1378,7 @@ export default function LandingPage({ page = 'home' }) {
           </div>
         </div>
       </section>}
+      </main>
 
       <SiteFooter onOpenChat={() => setChatOpen(true)} chatOpen={chatOpen} />
 
