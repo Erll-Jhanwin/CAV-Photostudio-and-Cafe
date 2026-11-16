@@ -9,6 +9,14 @@ The frontend is a React single-page application. Configure the Render static sit
 
 The API rewrite must precede the SPA fallback. Otherwise Django API paths return the frontend HTML document. Both rules are versioned in the root `render.yaml`; for an existing static site that was not created from the Blueprint, add them in Render Dashboard under Static Site > Redirects/Rewrites, with the API rule first. Verify the API path returns Django JSON before enabling traffic.
 
+## Custom domain
+
+The Render Blueprint declares `cavphotostudiocafe.com` on the frontend static site. Render automatically adds the matching `www` hostname and redirects it to the root domain. If the static site is not managed by this Blueprint, add the root and `www` hostnames under the frontend service's Settings > Custom Domains in Render.
+
+The DNS provider must point both hostnames to the frontend service. For DNS providers that support an apex `A` record, set `@` to `216.24.57.1` and `www` as a `CNAME` to `cav-photostudio-and-cafe-frontend.onrender.com`. Providers that support `ANAME`, `ALIAS`, or CNAME flattening can point the root directly to that Render hostname. Remove conflicting parking/redirect records and any manually configured `AAAA` records, since Render custom domains use IPv4. Then verify the domain in Render and wait for TLS provisioning.
+
+On 2026-11-16, both `cavphotostudiocafe.com` and `www.cavphotostudiocafe.com` resolved to `198.54.117.242`, a destination different from Render's documented root-domain IP (`216.24.57.1`). Updating the DNS records at the provider is required before the public domain can reach this site.
+
 ## Environment settings
 
 The checked-in `render.yaml` supplies public frontend configuration such as the API path and Google OAuth client ID. Locally, `frontend/load-render-env.cjs` reads `cav_env/CAV-Photostudio-and-Cafe-frontend.env` and passes only an explicit public-variable allowlist to Create React App. The backend export is a local development file and is loaded by Django locally. Do not copy the whole export into Render: enter production values individually as managed backend secrets, and use a restricted non-owner `DATABASE_URL` role without `BYPASSRLS`. Keep credentials out of frontend variables and the static bundle.
