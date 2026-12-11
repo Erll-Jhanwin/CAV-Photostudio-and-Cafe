@@ -46,8 +46,8 @@ export function Button({
       aria-busy={loading || undefined}
       {...props}
       className={`
-        relative inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg font-bold leading-snug
-        transition-[transform,background-color,border-color,color,box-shadow,opacity] duration-200 ease-out hover:-translate-y-px active:translate-y-0 active:scale-[0.99]
+        cav-button relative inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg font-bold leading-snug
+        transition-[transform,background-color,border-color,color,box-shadow,opacity] duration-[180ms] ease-out hover:-translate-y-px active:translate-y-0 active:scale-[0.97]
         disabled:opacity-55 disabled:cursor-not-allowed disabled:hover:translate-y-0 disabled:active:scale-100
         focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold
         overflow-hidden
@@ -89,7 +89,7 @@ export function IconButton({ icon, label, variant = 'ghost', size = 'md', classN
       aria-label={label}
       {...props}
       className={`
-        inline-flex min-h-10 min-w-10 items-center justify-center rounded-xl transition-[transform,background-color,border-color,color,box-shadow,opacity] duration-200 ease-out hover:-translate-y-px active:translate-y-0 active:scale-[0.99]
+        cav-icon-button inline-flex min-h-10 min-w-10 items-center justify-center rounded-xl transition-[transform,background-color,border-color,color,box-shadow,opacity] duration-[180ms] ease-out hover:-translate-y-px active:translate-y-0 active:scale-[0.97]
         focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold
         ${variants[variant] || variants.ghost}
         ${size === 'sm' ? 'p-1.5' : size === 'lg' ? 'p-3' : 'p-2'}

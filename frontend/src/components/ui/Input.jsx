@@ -28,7 +28,7 @@ export const Input = forwardRef(({ label, icon: Icon, suffix, error, className =
           className={`
             min-h-11 w-full bg-white/90 border rounded-xl px-3.5 py-2.5 text-sm text-espresso shadow-[0_5px_16px_rgba(46,26,17,0.035)]
             placeholder:text-espresso/55
-            transition-all duration-300 ease-out
+            transition-[border-color,box-shadow,background-color] duration-[180ms] ease-out
             focus:outline-none focus:border-gold focus:ring-4 focus:ring-gold/15 focus:bg-white
             disabled:opacity-50 disabled:cursor-not-allowed
             ${Icon ? 'pl-10' : ''}
@@ -76,7 +76,7 @@ export const Select = forwardRef(({ label, icon: Icon, error, options = [], clas
           aria-describedby={error ? errorId : props['aria-describedby']}
           className={`
             min-h-11 w-full bg-white/90 border rounded-xl px-3.5 py-2.5 text-sm text-espresso shadow-[0_5px_16px_rgba(46,26,17,0.035)]
-            transition-all duration-300 ease-out
+            transition-[border-color,box-shadow,background-color] duration-[180ms] ease-out
             focus:outline-none focus:border-gold focus:ring-4 focus:ring-gold/15 focus:bg-white
             disabled:opacity-50 disabled:cursor-not-allowed
             ${Icon ? 'pl-10' : ''}
@@ -118,7 +118,7 @@ export const Textarea = forwardRef(({ label, error, className = '', containerCla
         className={`
           min-h-11 w-full bg-white/90 border rounded-xl px-3.5 py-2.5 text-sm text-espresso
           placeholder:text-espresso/55 resize-none shadow-[0_5px_16px_rgba(46,26,17,0.035)]
-          transition-all duration-300 ease-out
+          transition-[border-color,box-shadow,background-color] duration-[180ms] ease-out
           focus:outline-none focus:border-gold focus:ring-4 focus:ring-gold/15 focus:bg-white
           disabled:opacity-50 disabled:cursor-not-allowed
           ${error ? 'border-red-400' : 'border-espresso/10'}

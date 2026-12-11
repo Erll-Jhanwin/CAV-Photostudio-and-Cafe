@@ -96,7 +96,7 @@ export function Sidebar({
         data-mobile-open={mobileOpen ? 'true' : 'false'}
         className={`dashboard-sidebar
           fixed md:sticky top-0 left-0 z-30 h-screen w-64 bg-espresso text-cream
-          flex flex-col shrink-0 p-5 transition-transform duration-300
+          flex flex-col shrink-0 p-5 transition-transform duration-[220ms] ease-out
           ${mobileOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0'}
         `}
       >
@@ -120,7 +120,7 @@ export function Sidebar({
                   <button
                     type="button"
                     onClick={() => setExpandedItems(current => ({ ...current, [item.key]: !expanded }))}
-                    className={`w-full rounded-lg px-3 py-2.5 text-left text-sm font-semibold flex items-center gap-2.5 transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold ${item.active ? 'bg-white/10 text-cream' : 'text-cream/70 hover:bg-white/5 hover:text-cream'}`}
+                    className={`w-full rounded-lg px-3 py-2.5 text-left text-sm font-semibold flex items-center gap-2.5 transition-[background-color,color,box-shadow] duration-[180ms] ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold ${item.active ? 'bg-white/10 text-cream' : 'text-cream/70 hover:bg-white/5 hover:text-cream'}`}
                     aria-expanded={expanded}
                     aria-controls={`${item.key}-submenu`}
                   >
@@ -153,7 +153,7 @@ export function Sidebar({
                 onClick={() => { item.onClick?.(); onMobileClose?.(); }}
                 className={`
                   w-full text-left px-3 py-2.5 rounded-lg text-sm font-semibold flex items-center gap-2.5
-                  transition-all duration-150
+                transition-[background-color,color,box-shadow] duration-[180ms] ease-out
                   focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold
                   ${item.active
                     ? 'bg-gold text-espresso shadow-md'

@@ -2,8 +2,8 @@ export function Card({ children, className = '', padding = true, hover = false, 
   return (
     <div
       className={`
-        bg-white/95 rounded-2xl border border-espresso/[0.06] shadow-[0_12px_32px_rgba(46,26,17,0.06)]
-        ${hover ? 'hover:shadow-[0_18px_42px_rgba(46,26,17,0.10)] hover:-translate-y-0.5 transition-all duration-200 ease-out' : ''}
+        cav-card bg-white/95 rounded-2xl border border-espresso/[0.06] shadow-[0_12px_32px_rgba(46,26,17,0.06)]
+        ${hover ? 'cav-card-hover hover:shadow-[0_18px_42px_rgba(46,26,17,0.10)] hover:-translate-y-0.5 transition-[transform,box-shadow,border-color] duration-200 ease-out' : ''}
         ${padding ? 'p-3 sm:p-4' : ''}
         ${className}
       `}

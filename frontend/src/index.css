@@ -471,6 +471,331 @@
   }
 }
 
+/* Shared finishing details for public pages and the admin, customer, and staff consoles. */
+:root {
+  --cav-surface: #fffefa;
+  --cav-surface-raised: #ffffff;
+  --cav-line-strong: rgba(46, 26, 17, 0.14);
+  --cav-shadow-soft: 0 12px 34px rgba(46, 26, 17, 0.055);
+}
+
+body {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+::selection {
+  color: #2e1a11;
+  background: rgba(212, 175, 55, 0.34);
+}
+
+:where(button, a, input, select, textarea, [role='button']):focus-visible {
+  outline: 2px solid #805b12;
+  outline-offset: 3px;
+}
+
+.dashboard-main {
+  padding: clamp(1rem, 1.5vw, 1.5rem) !important;
+}
+
+.dashboard-sidebar {
+  box-shadow: 10px 0 32px rgba(36, 19, 11, 0.09);
+}
+
+#dashboard-navigation nav > button,
+#dashboard-navigation nav > div > button {
+  min-height: 2.75rem;
+  letter-spacing: -0.01em;
+}
+
+#dashboard-navigation nav > button[aria-current='page'],
+#dashboard-navigation nav button[aria-current='page'] {
+  box-shadow: inset 2px 0 0 #f3e5ab, 0 5px 16px rgba(12, 7, 3, 0.12);
+}
+
+.cav-card,
+.premium-card {
+  background-color: var(--cav-surface-raised);
+  box-shadow: var(--cav-shadow-soft);
+}
+
+.dashboard-main table {
+  line-height: 1.5;
+}
+
+.dashboard-main table thead th {
+  background: #f7f3eb;
+  color: #604b3f;
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+}
+
+.dashboard-main table tbody td {
+  color: #4c3b32;
+}
+
+.dashboard-main table tbody tr:last-child {
+  border-bottom-color: transparent;
+}
+
+.dashboard-main input:not([type='checkbox']):not([type='radio']):not([type='file']),
+.dashboard-main select,
+.dashboard-main textarea {
+  background-color: #fffefa;
+}
+
+.dashboard-main input::placeholder,
+.dashboard-main textarea::placeholder {
+  color: #806f63;
+  opacity: 1;
+}
+
+.dashboard-main :disabled {
+  cursor: not-allowed;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dashboard-sidebar nav button:not([aria-current='page']):hover {
+    transform: translateX(2px);
+  }
+
+  .cav-card-hover:hover {
+    border-color: rgba(170, 124, 17, 0.2) !important;
+    box-shadow: 0 16px 38px rgba(46, 26, 17, 0.09) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .dashboard-main {
+    padding: 1rem !important;
+  }
+
+  .dashboard-main table {
+    font-size: 0.875rem;
+  }
+
+  .dashboard-main [class*='grid-cols-'] {
+    min-width: 0;
+  }
+
+  .dashboard-main :is(.rounded-2xl, .rounded-3xl) {
+    scroll-margin-top: 5rem;
+  }
+
+  .cav-mobile-header {
+    min-height: calc(3.5rem + env(safe-area-inset-top));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-sidebar nav button:not([aria-current='page']):hover,
+  .cav-card-hover:hover {
+    transform: none;
+  }
+}
+
+/* CAV's shared visual system: warm editorial type, quiet surfaces, and crisp controls. */
+:root {
+  --cav-paper: #f8f5ef;
+  --cav-ink: #2e1a11;
+  --cav-muted: #705d52;
+  --cav-line: rgba(46, 26, 17, 0.1);
+  --cav-accent: #aa7c11;
+  --cav-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --cav-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  color-scheme: light;
+}
+
+:focus-visible {
+  outline-color: #805b12 !important;
+}
+
+html {
+  font-size: 16px;
+  background: var(--cav-paper);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  color: var(--cav-ink);
+  background:
+    radial-gradient(ellipse at 88% 0%, rgba(212, 175, 55, 0.055), transparent 28rem),
+    var(--cav-paper);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+h1,
+h2 {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.035em !important;
+  text-wrap: balance;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+.heading-page {
+  font-size: clamp(1.65rem, 2vw, 2.15rem) !important;
+  line-height: 1.12 !important;
+}
+
+.heading-section {
+  font-size: 1.12rem !important;
+}
+
+.dashboard-shell {
+  background-color: var(--cav-paper);
+}
+
+.dashboard-main {
+  background-image: radial-gradient(ellipse at 94% 2%, rgba(212, 175, 55, 0.045), transparent 26rem);
+}
+
+.dashboard-sidebar {
+  background: linear-gradient(165deg, #342016 0%, #28170f 52%, #1c0f0a 100%) !important;
+  box-shadow: 12px 0 36px rgba(36, 19, 11, 0.08);
+}
+
+#dashboard-navigation nav > button,
+#dashboard-navigation nav > div > button {
+  min-height: 2.75rem;
+  border-radius: 0.85rem;
+}
+
+#dashboard-navigation nav > button[aria-current='page'] {
+  box-shadow: 0 8px 18px rgba(12, 7, 3, 0.16);
+}
+
+.cav-mobile-header {
+  border-color: var(--cav-line) !important;
+  background: rgba(248, 245, 239, 0.94) !important;
+  box-shadow: 0 6px 18px rgba(46, 26, 17, 0.035);
+}
+
+.cav-card {
+  border-color: rgba(46, 26, 17, 0.09) !important;
+  border-radius: 1.1rem !important;
+  box-shadow: 0 8px 24px rgba(46, 26, 17, 0.045) !important;
+}
+
+.premium-card {
+  border-color: rgba(46, 26, 17, 0.09);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 14px 38px rgba(46, 26, 17, 0.065);
+}
+
+input:not([type='checkbox']):not([type='radio']):not([type='file']),
+select,
+textarea {
+  border-color: rgba(46, 26, 17, 0.16);
+  border-radius: 0.75rem;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+input:not([type='checkbox']):not([type='radio']):not([type='file']):focus,
+select:focus,
+textarea:focus {
+  border-color: #aa7c11;
+  box-shadow: 0 0 0 3px rgba(170, 124, 17, 0.14);
+}
+
+input[aria-invalid='true'],
+select[aria-invalid='true'],
+textarea[aria-invalid='true'] {
+  border-color: #b42318 !important;
+  box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.1);
+}
+
+button,
+a,
+[role='button'] {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+button:not(:disabled) {
+  transition-timing-function: var(--cav-ease-out);
+}
+
+button:active:not(:disabled),
+[role='button']:active {
+  transform: scale(0.98);
+}
+
+.dashboard-main table thead th {
+  color: #604b3f;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+
+.dashboard-main table tbody tr {
+  transition: background-color 150ms ease;
+}
+
+.dashboard-main table tbody tr:nth-child(even) {
+  background-color: rgba(248, 245, 239, 0.48);
+}
+
+.skip-link {
+  z-index: 1000;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cav-card-hover:hover {
+    transform: translateY(-2px);
+  }
+
+  .dashboard-main table tbody tr:hover {
+    background-color: rgba(212, 175, 55, 0.08);
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cav-card-hover:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 767px) {
+  body {
+    font-size: 1rem;
+  }
+
+  .dashboard-main {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .dashboard-main table {
+    font-size: 0.8125rem;
+  }
+
+  button.cav-button,
+  button.cav-icon-button {
+    min-height: 2.75rem;
+  }
+
+  button.cav-icon-button {
+    min-width: 2.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button:active:not(:disabled),
+  [role='button']:active,
+  .cav-card-hover:hover {
+    transform: none;
+  }
+}
+
 .skeleton-shimmer {
   background: linear-gradient(90deg, rgba(46,26,17,0.04) 25%, rgba(46,26,17,0.09) 50%, rgba(46,26,17,0.04) 75%);
   background-size: 200% 100%;

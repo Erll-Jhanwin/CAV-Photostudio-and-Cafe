@@ -28,7 +28,7 @@ module.exports = {
         }
       },
       fontFamily: {
-        serif: ['DM Sans', 'sans-serif'],
+        serif: ['Playfair Display', 'Georgia', 'serif'],
         sans: ['DM Sans', 'sans-serif'],
         mono: ['DM Sans', 'sans-serif'],
       }
